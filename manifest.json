@@ -5,9 +5,9 @@
   "display": "standalone",
   "name": "RK INTERACTIVE",
   "orientation": "any",
-  "scope": "/",
+  "scope": "/rk-interactive-official/",
   "short_name": "RKINTERACTIVE",
-  "start_url": "/",
+  "start_url": "/rk-interactive-official/",
   "theme_color": "#080816",
   "icons": [
     {
