@@ -1,8 +1,53 @@
 {
-  "name": "RK INTERACTIVE OFFICIAL",
-  "short_name": "RK INTERACTIVE",
-  "start_url": "./",
+  "background_color": "#ffffff",
+  "description": "RK INTERACTIVE - Explore games, AI tools and digital entertainment.",
+  "dir": "ltr",
   "display": "standalone",
-  "background_color": "#090909",
-  "theme_color": "#090909"
+  "name": "RK INTERACTIVE",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "RKINTERACTIVE",
+  "start_url": "/",
+  "theme_color": "#080816",
+  "icons": [
+    {
+      "src": "https://raunakalone184-sys.github.io/rk-interactive-official/rk-favicon-32.png",
+      "type": "image/png",
+      "sizes": "32x32",
+      "isSquare": true,
+      "isPng": true,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 32,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    },
+    {
+      "src": "https://raunakalone184-sys.github.io/rk-interactive-official/rk-favicon-16.png",
+      "type": "image/png",
+      "sizes": "16x16",
+      "isSquare": true,
+      "isPng": true,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 16,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    },
+    {
+      "src": "https://raunakalone184-sys.github.io/rk-interactive-official/rk-favicon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "isSquare": true,
+      "isPng": true,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 512,
+      "is512x512": true,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ]
 }
