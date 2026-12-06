@@ -311,5 +311,15 @@ Partners,
     <strong>RK INTERACTIVE</strong>
     <p>Innovation | Gaming | Technology</p>
     <p>© 2026 RK INTERACTIVE. All Rights Reserved.</p>
-</footer></body>
+</footer>
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js");
+  });
+}
+</script>
+
+</body>
 </html>
