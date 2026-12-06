@@ -1,5 +1,5 @@
 {
-  "background_color": "#ffffff",
+  "background_color": "#080817",
   "description": "RK INTERACTIVE - Explore games, AI tools and digital entertainment.",
   "dir": "ltr",
   "display": "standalone",
@@ -49,5 +49,6 @@
       "is256x256": false,
       "is192x192": false
     }
-  ]
+  ],
+  "id": "rk-interactive-app"
 }
