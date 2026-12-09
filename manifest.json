@@ -10,45 +10,10 @@
   "start_url": "/rk-interactive-official/",
   "theme_color": "#080816",
   "icons": [
-    {
-      "src": "https://raunakalone184-sys.github.io/rk-interactive-official/rk-favicon-32.png",
-      "type": "image/png",
-      "sizes": "32x32",
-      "isSquare": true,
-      "isPng": true,
-      "isWebp": false,
-      "isJpg": false,
-      "width": 32,
-      "is512x512": false,
-      "is256x256": false,
-      "is192x192": false
-    },
-    {
-      "src": "https://raunakalone184-sys.github.io/rk-interactive-official/rk-favicon-16.png",
-      "type": "image/png",
-      "sizes": "16x16",
-      "isSquare": true,
-      "isPng": true,
-      "isWebp": false,
-      "isJpg": false,
-      "width": 16,
-      "is512x512": false,
-      "is256x256": false,
-      "is192x192": false
-    },
-    {
-      "src": "https://raunakalone184-sys.github.io/rk-interactive-official/rk-favicon-512.png",
-      "type": "image/png",
-      "sizes": "512x512",
-      "isSquare": true,
-      "isPng": true,
-      "isWebp": false,
-      "isJpg": false,
-      "width": 512,
-      "is512x512": true,
-      "is256x256": false,
-      "is192x192": false
-    }
-  ],
-  "id": "rk-interactive-app"
-}
+  {
+    "src": "https://raunakalone184-sys.github.io/rk-interactive-official/rk-wolf-logo.png",
+    "type": "image/png",
+    "sizes": "512x512",
+    "purpose": "any"
+  }
+],
