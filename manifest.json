@@ -1,19 +1,22 @@
 {
-  "background_color": "#080817",
-  "description": "RK INTERACTIVE - Explore games, AI tools and digital entertainment.",
-  "dir": "ltr",
-  "display": "standalone",
+  "id": "/rk-interactive-official/",
   "name": "RK INTERACTIVE",
-  "orientation": "any",
-  "scope": "/rk-interactive-official/",
   "short_name": "RKINTERACTIVE",
+  "description": "RK INTERACTIVE is a gaming and digital entertainment platform featuring exciting games, AI tools, cloud gaming and innovative experiences. We Create. You Explore.",
   "start_url": "/rk-interactive-official/",
+  "scope": "/rk-interactive-official/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#080816",
   "theme_color": "#080816",
+  "dir": "ltr",
+  "lang": "en",
   "icons": [
-  {
-    "src": "https://raunakalone184-sys.github.io/rk-interactive-official/rk-wolf-logo.png",
-    "type": "image/png",
-    "sizes": "512x512",
-    "purpose": "any"
-  }
-],
+    {
+      "src": "/rk-interactive-official/rk-wolf-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
